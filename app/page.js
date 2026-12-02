@@ -1,5 +1,5 @@
 const siteUrl = "https://santokurokumi-sapporo.vercel.app";
-const storeName = "三徳六味";
+const storeName = "割烹 三徳六味";
 const romanizedName = "Santokurokumi";
 const phone = "090-1380-2131";
 const address = "北海道札幌市中央区南4条西23丁目1-36";
@@ -59,7 +59,7 @@ const faqs = [
 ];
 
 const areasJa = [
-  "三徳六味", "三徳六味 札幌", "三徳六味 円山", "さんとくろくみ", "サントクロクミ",
+  "割烹 三徳六味", "三徳六味 札幌", "三徳六味 円山", "さんとくろくみ", "サントクロクミ",
   "札幌", "札幌市", "札幌市中央区", "円山", "円山公園", "円山公園駅", "裏参道",
   "南4条西23丁目", "西18丁目", "西18丁目駅", "西28丁目", "北海道", "北海道札幌",
   "裏参道エリア", "北海道神宮周辺", "札幌円山エリア", "円山公園駅4番出口",
@@ -100,7 +100,7 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: storeName,
+  name: "割烹 三徳六味",
   alternateName: ["割烹 三徳六味", "サントクロクミ", romanizedName],
   url: siteUrl,
   image: [
@@ -159,12 +159,9 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="三徳六味 トップ">
-          <span className="brand-jp">三徳六味</span>
-          <span className="brand-en">SANTOKUROKUMI · SAPPORO</span>
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label="三徳六味 トップ">{"割烹 三徳六味"}</a>
         <nav aria-label="メインナビゲーション">
-          <a href="#philosophy">三徳六味</a>
+          <a href="#philosophy">{"割烹 三徳六味"}</a>
           <a href="#cuisine">料理</a>
           <a href="#course">コース</a>
           <a href="#space">店内</a>
@@ -189,10 +186,7 @@ export default function Home() {
           <div className="hero-shade" />
           <div className="hero-copy">
             <p className="hero-kicker">札幌・円山公園　日本料理／割烹／懐石・会席</p>
-            <h1 id="hero-title">
-              <span>三徳六味</span>
-              <small>SANTOKUROKUMI</small>
-            </h1>
+            <h1 id="hero-title" className="google-store-title">{"割烹 三徳六味"}</h1>
             <p className="hero-line">北海道の旬と、<br />出汁の余韻を一席に。</p>
             <p className="hero-lead">
               北海道と全国各地から選ぶ食材を、季節のコースに。<br />完全予約制の静かな割烹で、日本料理の時間をお楽しみください。
@@ -358,7 +352,7 @@ export default function Home() {
           <SectionTitle index="06" en="INFORMATION">店舗情報。</SectionTitle>
           <div className="info-grid">
             <dl className="info-list">
-              <div><dt>店名</dt><dd>三徳六味（サントクロクミ）</dd></div>
+              <div><dt>店名</dt><dd>{"割烹 三徳六味"}</dd></div>
               <div><dt>英語表記</dt><dd>Santokurokumi</dd></div>
               <div><dt>業態</dt><dd>日本料理・割烹・懐石／会席料理</dd></div>
               <div><dt>住所</dt><dd>{address}</dd></div>
@@ -479,7 +473,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-brand"><strong>三徳六味</strong><span>SANTOKUROKUMI · SAPPORO</span></div>
+        <div className="footer-brand google-store-brand">{"割烹 三徳六味"}</div>
         <address>{address}<br /><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></address>
         <div className="footer-nav"><a href="#cuisine">料理</a><a href="#course">コース</a><a href="#information">店舗情報</a><a href="#access">アクセス</a><a href="#english">English</a></div>
         <p className="footer-note">営業時間・メニュー・価格は変更になる場合があります。ご予約時に最新情報をご確認ください。</p>

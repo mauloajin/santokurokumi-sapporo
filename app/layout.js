@@ -1,3 +1,4 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://santokurokumi-sapporo.vercel.app";
@@ -5,7 +6,7 @@ const title = "三徳六味｜札幌・円山の日本料理・割烹｜完全�
 const description =
   "札幌・円山公園の日本料理店、三徳六味（サントクロクミ）。北海道と全国の旬の食材、出汁、土鍋ご飯を軸にした完全予約制の割烹です。円山公園駅4番出口から徒歩7分。コース、予約、営業時間、個室、アクセスをご案内します。";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
@@ -46,3 +47,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"割烹 三徳六味", openGraph:{...originalMetadata.openGraph,title:"割烹 三徳六味"},twitter:{...originalMetadata.twitter,title:"割烹 三徳六味"}};
